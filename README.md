@@ -216,12 +216,6 @@ python -c "import os; print('DATABASE_URL:', os.getenv('DATABASE_URL', 'Not set'
 4. Add tests
 5. Submit a pull request
 
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## 🆘 Support
-
 - Create an issue on GitHub
 - Check the [deployment guide](deployment-guide.md)
 - Review API documentation at `/docs`
